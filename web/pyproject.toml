@@ -1,0 +1,9 @@
+[project]
+name = "my-zappa-project"
+version = "0.1.0"
+description = "A simple Flask app deployed with Zappa"
+requires-python = ">=3.13"
+dependencies = [
+    "flask",
+    "zappa",
+]
